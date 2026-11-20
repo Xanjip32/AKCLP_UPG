@@ -1,0 +1,524 @@
+[
+ {
+  "name": "corner_cover",
+  "qty": 2,
+  "material": "PETG",
+  "orientation": "upside down, top rim on the bed",
+  "group": "1 lower corners",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 116.7,
+  "bbox": [
+   135.1,
+   70.6,
+   66.0
+  ],
+  "fits": true,
+  "r_max": 72.1,
+  "bodies": 1
+ },
+ {
+  "name": "corner_cover_dock",
+  "qty": 1,
+  "material": "PETG",
+  "orientation": "upside down, top rim + dock tab on the bed (fit at tower A)",
+  "group": "1 lower corners",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 119.9,
+  "bbox": [
+   135.1,
+   84.6,
+   66.0
+  ],
+  "fits": true,
+  "r_max": 74.9,
+  "bodies": 1
+ },
+ {
+  "name": "clip_coupon",
+  "qty": 1,
+  "material": "PETG (same as covers)",
+  "orientation": "upright as exported, 0.2 mm layers",
+  "group": "0 test",
+  "provisional": false,
+  "watertight": true,
+  "volume_cm3": 24.4,
+  "bbox": [
+   152.8,
+   28.8,
+   20.0
+  ],
+  "fits": true,
+  "r_max": 77.7,
+  "bodies": 5
+ },
+ {
+  "name": "tower_cover_1",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "upright, bottom end on the bed",
+  "group": "2 tower covers",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 47.1,
+  "bbox": [
+   24.8,
+   28.8,
+   198.7
+  ],
+  "fits": true,
+  "r_max": 19.0,
+  "bodies": 1
+ },
+ {
+  "name": "tower_cover_2",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "upright, joint plug pointing up",
+  "group": "2 tower covers",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 48.2,
+  "bbox": [
+   24.8,
+   28.8,
+   208.7
+  ],
+  "fits": true,
+  "r_max": 19.0,
+  "bodies": 1
+ },
+ {
+  "name": "tower_cover_3",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "upright, joint plug pointing up",
+  "group": "2 tower covers",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 48.2,
+  "bbox": [
+   24.8,
+   28.8,
+   208.7
+  ],
+  "fits": true,
+  "r_max": 19.0,
+  "bodies": 1
+ },
+ {
+  "name": "top_cap",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "roof down",
+  "group": "3 top V1",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 48.0,
+  "bbox": [
+   117.4,
+   100.7,
+   29.0
+  ],
+  "fits": true,
+  "r_max": 66.1,
+  "bodies": 1
+ },
+ {
+  "name": "top_fascia_R",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "upside down, top lip on the bed",
+  "group": "3 top V1",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 27.3,
+  "bbox": [
+   135.5,
+   24.6,
+   29.0
+  ],
+  "fits": true,
+  "r_max": 68.9,
+  "bodies": 1
+ },
+ {
+  "name": "top_fascia_L",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "upside down, top lip on the bed",
+  "group": "3 top V1",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 27.3,
+  "bbox": [
+   135.5,
+   24.6,
+   29.0
+  ],
+  "fits": true,
+  "r_max": 68.9,
+  "bodies": 1
+ },
+ {
+  "name": "spool_hub",
+  "qty": 1,
+  "material": "PETG 40% infill",
+  "orientation": "flat",
+  "group": "4 top V2",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 106.6,
+  "bbox": [
+   102.8,
+   90.1,
+   16.0
+  ],
+  "fits": true,
+  "r_max": 51.4,
+  "bodies": 1
+ },
+ {
+  "name": "spool_spoke",
+  "qty": 3,
+  "material": "PETG 40% infill",
+  "orientation": "flat, foot pad on the bed",
+  "group": "4 top V2",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 31.3,
+  "bbox": [
+   46.0,
+   85.6,
+   16.0
+  ],
+  "fits": true,
+  "r_max": 47.9,
+  "bodies": 1
+ },
+ {
+  "name": "spool_post",
+  "qty": 1,
+  "material": "PETG 40% infill",
+  "orientation": "flange on the bed",
+  "group": "4 top V2",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 79.7,
+  "bbox": [
+   94.0,
+   81.4,
+   117.0
+  ],
+  "fits": true,
+  "r_max": 47.0,
+  "bodies": 1
+ },
+ {
+  "name": "spool_arm_root",
+  "qty": 3,
+  "material": "PETG 50% infill",
+  "orientation": "on its side (bolt holes vertical)",
+  "group": "4 top V2",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 21.9,
+  "bbox": [
+   28.0,
+   44.0,
+   22.0
+  ],
+  "fits": true,
+  "r_max": 26.1,
+  "bodies": 1
+ },
+ {
+  "name": "spool_spacer",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "flat",
+  "group": "4 top V2",
+  "provisional": false,
+  "watertight": true,
+  "volume_cm3": 0.6,
+  "bbox": [
+   18.0,
+   18.0,
+   3.0
+  ],
+  "fits": true,
+  "r_max": 9.0,
+  "bodies": 1
+ },
+ {
+  "name": "spool_cone",
+  "qty": 6,
+  "material": "PETG",
+  "orientation": "flange on the bed",
+  "group": "4 top V2",
+  "provisional": false,
+  "watertight": true,
+  "volume_cm3": 61.4,
+  "bbox": [
+   88.0,
+   88.0,
+   21.0
+  ],
+  "fits": true,
+  "r_max": 44.0,
+  "bodies": 1
+ },
+ {
+  "name": "spool_knob",
+  "qty": 3,
+  "material": "PETG",
+  "orientation": "flat face down",
+  "group": "4 top V2",
+  "provisional": false,
+  "watertight": true,
+  "volume_cm3": 14.5,
+  "bbox": [
+   40.0,
+   40.0,
+   14.0
+  ],
+  "fits": true,
+  "r_max": 20.0,
+  "bodies": 1
+ },
+ {
+  "name": "effector",
+  "qty": 1,
+  "material": "ASA/ABS (PETG ok)",
+  "orientation": "plate bottom on the bed",
+  "group": "5 effector",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 22.9,
+  "bbox": [
+   78.6,
+   68.1,
+   10.0
+  ],
+  "fits": true,
+  "r_max": 40.2,
+  "bodies": 1
+ },
+ {
+  "name": "eff_clamp",
+  "qty": 1,
+  "material": "ASA/ABS",
+  "orientation": "as exported, support under the clamp body (tongue down)",
+  "group": "5 effector",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 7.7,
+  "bbox": [
+   47.5,
+   34.0,
+   22.9
+  ],
+  "fits": true,
+  "r_max": 26.0,
+  "bodies": 1
+ },
+ {
+  "name": "eff_shroud",
+  "qty": 1,
+  "material": "ASA/ABS (required, near hot block)",
+  "orientation": "top face down",
+  "group": "5 effector",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 16.4,
+  "bbox": [
+   39.0,
+   35.0,
+   50.8
+  ],
+  "fits": true,
+  "r_max": 26.2,
+  "bodies": 1
+ },
+ {
+  "name": "probe_bracket",
+  "qty": 1,
+  "material": "ASA/PETG",
+  "orientation": "back of the arm on the bed",
+  "group": "5 effector",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 7.6,
+  "bbox": [
+   17.0,
+   58.4,
+   14.0
+  ],
+  "fits": true,
+  "r_max": 30.4,
+  "bodies": 1
+ },
+ {
+  "name": "psu_strap_1_CA",
+  "qty": 1,
+  "material": "PETG 50% infill",
+  "orientation": "rail side down",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 34.9,
+  "bbox": [
+   174.4,
+   49.3,
+   10.0
+  ],
+  "fits": true,
+  "r_max": 88.5,
+  "bodies": 1
+ },
+ {
+  "name": "psu_strap_1_BC",
+  "qty": 1,
+  "material": "PETG 50% infill",
+  "orientation": "rail side down",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 35.3,
+  "bbox": [
+   174.4,
+   49.3,
+   10.0
+  ],
+  "fits": true,
+  "r_max": 88.5,
+  "bodies": 1
+ },
+ {
+  "name": "psu_strap_2_CA",
+  "qty": 1,
+  "material": "PETG 50% infill",
+  "orientation": "rail side down",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 24.7,
+  "bbox": [
+   135.2,
+   49.3,
+   10.0
+  ],
+  "fits": true,
+  "r_max": 69.3,
+  "bodies": 1
+ },
+ {
+  "name": "psu_strap_2_BC",
+  "qty": 1,
+  "material": "PETG 50% infill",
+  "orientation": "rail side down",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 25.1,
+  "bbox": [
+   135.2,
+   49.3,
+   10.0
+  ],
+  "fits": true,
+  "r_max": 69.3,
+  "bodies": 1
+ },
+ {
+  "name": "psu_clip",
+  "qty": 2,
+  "material": "PETG",
+  "orientation": "leg flat on the bed",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 2.4,
+  "bbox": [
+   34.0,
+   18.0,
+   14.0
+  ],
+  "fits": true,
+  "r_max": 19.2,
+  "bodies": 1
+ },
+ {
+  "name": "psu_term_cover",
+  "qty": 1,
+  "material": "PETG/ASA (V-0 PC-ABS if available)",
+  "orientation": "bottom wall on the bed",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 35.7,
+  "bbox": [
+   138.2,
+   46.2,
+   52.8
+  ],
+  "fits": true,
+  "r_max": 72.1,
+  "bodies": 1
+ },
+ {
+  "name": "inlet_bracket",
+  "qty": 1,
+  "material": "PETG/ASA",
+  "orientation": "face plate on the bed",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 23.7,
+  "bbox": [
+   75.8,
+   85.4,
+   39.5
+  ],
+  "fits": true,
+  "r_max": 42.7,
+  "bodies": 1
+ },
+ {
+  "name": "psu_strap_2_BC_inlet",
+  "qty": 0,
+  "material": "PETG/ASA",
+  "orientation": "ALTERNATIVE to psu_strap_2_BC + inlet_bracket (one print); face plate on the bed, support under the strap",
+  "group": "6 power (alt)",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 48.7,
+  "bbox": [
+   75.8,
+   128.5,
+   136.5
+  ],
+  "fits": true,
+  "r_max": 66.5,
+  "bodies": 1
+ },
+ {
+  "name": "golf_riser",
+  "qty": 3,
+  "material": "PETG 60% infill",
+  "orientation": "flat",
+  "group": "6 power",
+  "provisional": true,
+  "watertight": true,
+  "volume_cm3": 87.8,
+  "bbox": [
+   105.1,
+   62.4,
+   22.0
+  ],
+  "fits": true,
+  "r_max": 56.7,
+  "bodies": 1
+ }
+]
