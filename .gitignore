@@ -1,0 +1,16 @@
+# slicer output
+*.gcode
+*.3mf
+*.gcode.3mf
+
+# CAD scratch
+*.f3d
+*.f3z
+*.sc
+*~
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
