@@ -20,6 +20,18 @@ upstream, so this page links out rather than repeating them.
 
 ---
 
+## As built
+
+<p align="center">
+  <img src="../../docs/images/electronics_bay.png" width="460" alt="Electronics bay as built"/>
+</p>
+
+SKR Pico on the left, external MOSFET module with the red heatsink top right, Raspberry Pi 3B
+below. Bed current reaches the MOSFET's screw terminals directly from the external SMPS; the only
+thing running between the board and the module is the signal pair.
+
+---
+
 ## Block diagram
 
 ```mermaid
