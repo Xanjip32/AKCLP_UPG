@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- `parts/electronics` — documentation of the controller, host and bed wiring, with links to the
+  upstream Klipper, SKR Pico and Mainsail resources. `cfg/` is deliberately empty until a verified
+  `printer.cfg` exists.
+
 ### Planned
 - `electronics` — mid shelf and vented bottom floor for the base bay (needs PSU dimensions)
 - `effector` — toolhead for a V6-class hotend

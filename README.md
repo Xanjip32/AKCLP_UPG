@@ -39,7 +39,7 @@ Both are exported from the same source model, so they cannot drift apart.
 | [`base`](parts/base) | Plinth the printer stands on: skirt walls + vented top plate, PSU and electronics inside | **v0.1** — published, unprinted |
 | `effector` | Toolhead for a V6-class hotend | planned |
 | `pillars` | Tower covers | planned |
-| `electronics` | SKR Pico + Pi tray, mid shelf, bottom floor | planned |
+| [`electronics`](parts/electronics) | What the machine runs on: SKR Pico + Pi 3B over USB, external MOSFET bed. Docs and links, no parts yet | **v0.1** — documentation |
 
 New modules land one at a time, each with its own README, parts list and measurements.
 
