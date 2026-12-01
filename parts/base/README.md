@@ -4,7 +4,11 @@ A plinth the printer stands on. Honeycomb skirt walls around the outside, a vent
 the top, and a clear bay inside for the PSU and electronics.
 
 <p align="center">
-  <img src="../../docs/images/base_parts.png" width="760" alt="Base parts"/>
+  <img src="../../docs/images/base_assembly.png" width="520" alt="Base assembly"/>
+</p>
+
+<p align="center">
+  <img src="../../docs/images/topplate_3parts.png" width="880" alt="Top plate, three parts"/>
 </p>
 
 **Status: v0.1, published but never printed.** See the caveat in the root README.

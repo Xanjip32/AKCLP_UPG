@@ -2,7 +2,7 @@
 <p align="center"><b>Upgrades for the Anycubic Kossel Linear Plus</b></p>
 
 <p align="center">
-  <img src="docs/images/base_assembly.png" width="520" alt="Base assembly"/>
+  <img src="docs/images/topplate_3parts.png" width="880" alt="Base top plate, three parts"/>
 </p>
 
 <p align="center">
@@ -11,6 +11,19 @@
   <img alt="controller" src="https://img.shields.io/badge/controller-SKR%20Pico%20%2B%20Klipper-blue"/>
   <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-green"/>
 </p>
+
+---
+
+## The machine
+
+<p align="center">
+  <img src="docs/images/printer.png" width="420" alt="The printer this repository is for"/>
+</p>
+
+A stock Anycubic Kossel Linear Plus frame, now running a BTT SKR Pico with a Raspberry Pi 3B on
+Klipper, and a 12 V heated bed fed through an external MOSFET from its own supply. Printed upgrades
+replace the stock parts one module at a time. See [`parts/electronics`](parts/electronics) for how
+it is wired.
 
 ---
 
